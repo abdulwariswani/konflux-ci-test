@@ -32,6 +32,10 @@
 
 ## What is Konflux?
 
+
+
+
+
 Konflux is an open-source, Kubernetes-native CI/CD platform that manages the full software
 delivery lifecycle for software artifacts — with supply chain trust built in
 from the start. Built on [Tekton](https://tekton.dev/) and the
